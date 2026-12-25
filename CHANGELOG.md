@@ -3,8 +3,15 @@
 What changed in each version of Graphite. The [user guide](docs/guide.md) describes every
 feature in full.
 
-## Unreleased
+## 0.27.0
 
+- **Date calendar**: `/scheduled` and `/deadline` open a month calendar at the cursor instead
+  of a list. Dots mark the days with an exam (red), a deadline (amber) or scheduled tasks, and
+  the line under it says what is on the chosen day. Arrows, Page Up / Down, T for today, typed
+  dates (`2026-12-01`, `12-01`, `20`), quick picks (Today, Tomorrow, Sat, Next Mon, +1 week) or
+  a click. It opens on the block's current date and replaces it; Esc leaves the block as it
+  was. Clicking a date label on a block opens it too.
+- macOS build: the CI runner moved to macos-15 (macos-14 was retired).
 - **Desktop agenda**: Graphite writes `$XDG_STATE_HOME/nerv/agenda.toml` (exams not done or over,
   open deadlines from today, today's timed rows) for the desktop to watch: plain text, atomic,
   0600, rewritten a moment after the data changes and skipped when only the `written` time
@@ -18,16 +25,7 @@ feature in full.
   `~/.cache/ml4w/.../current_wallpaper`) and the Material-colour parser are gone. The colours now
   come from `--wallpaper` / `GRAPHITE_WALLPAPER`, NERV `wall.toml`, pywal, then the wallpaper
   found via awww / swww / hyprpaper, then the built-in palette.
-
-## 0.27.0
-
-- **Date calendar**: `/scheduled` and `/deadline` open a month calendar at the cursor instead
-  of a list. Dots mark the days with an exam (red), a deadline (amber) or scheduled tasks, and
-  the line under it says what is on the chosen day. Arrows, Page Up / Down, T for today, typed
-  dates (`2026-12-01`, `12-01`, `20`), quick picks (Today, Tomorrow, Sat, Next Mon, +1 week) or
-  a click. It opens on the block's current date and replaces it; Esc leaves the block as it
-  was. Clicking a date label on a block opens it too.
-- macOS build: the CI runner moved to macos-15 (macos-14 was retired).
+- The title card no longer shows placeholder text in its caption field.
 
 ## 0.26.1
 
