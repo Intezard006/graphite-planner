@@ -182,7 +182,7 @@ PagePrompt::PagePrompt(QWidget* host, std::function<bool(const QString&)> exists
 
     caption_ = new QLineEdit(card());
     caption_->setFont(eva ? cardCaptionFont(0.78) : th.bodyFont());
-    caption_->setPlaceholderText(eva ? "Caption, set to the right" : "Description (optional)");
+    if (!eva) caption_->setPlaceholderText("Description (optional)");  // the title card shows no prompt text
     caption_->setFrame(false);
     caption_->setAlignment(eva ? Qt::AlignRight : Qt::AlignLeft);
     caption_->installEventFilter(this);
